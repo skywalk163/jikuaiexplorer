@@ -1,12 +1,12 @@
 # jikuaiexplorer前端测试浏览器
 
-这是一个轻量级、跨平台且不缓存页面的浏览器，专为前端开发测试设计。
+这是一个轻量级、跨平台且不缓存页面的浏览器，专为前端开发测试设计。使用文心快码Comate辅助编程实现（其实大部分脏活累活都是Comate干的，我就是帮着把把关）
 
 jikuaiexplorer浏览器源码地址：[jikuaiexplorer:轻量级浏览器 - AtomGit | GitCode](https://gitcode.com/skywalk163/jikuaiexplorer)
 
 b站介绍视频：https://www.bilibili.com/video/BV11aUUBvEd4/
 
-
+创作过程见：https://skywalk.blog.csdn.net/article/details/155208446
 
 ## 特点
 
