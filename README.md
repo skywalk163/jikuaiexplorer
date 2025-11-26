@@ -80,3 +80,5 @@ python main.py
 - 持久性Cookie
 
 这确保了每次访问页面时都会从服务器获取最新内容，非常适合测试前端更改的即时效果。
+
+如果在Ubuntu Linux碰到gpl报错，可以创建一个系统版本python虚拟环境解决，具体参考[VENV_README.md](VENV_README.md)。
